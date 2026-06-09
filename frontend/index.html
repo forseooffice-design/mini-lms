@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple LMS</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">🎓 LearnHub</div>
+    <div id="userArea" class="user-area"></div>
+  </header>
+
+  <main id="app" class="container"></main>
+
+  <!-- Auth modal -->
+  <div id="authModal" class="modal hidden">
+    <div class="modal-card">
+      <h2 id="authTitle">Log in</h2>
+      <p id="authError" class="error hidden"></p>
+      <input id="authEmail" type="email" placeholder="Email" />
+      <input id="authPassword" type="password" placeholder="Password" />
+      <button id="authSubmit" class="btn primary">Continue</button>
+      <p class="switch">
+        <span id="authSwitchText">No account?</span>
+        <a href="#" id="authSwitch">Create one</a>
+      </p>
+      <a href="#" id="authClose" class="close">Cancel</a>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
